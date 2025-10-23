@@ -1,0 +1,123 @@
+:root {
+  --bs-primary: #3b14d5; /* Color principal UNIVO */
+}
+
+body {
+  font-family: 'Noto Serif', serif;
+  color: #333;
+  background-color: #fff;
+  font-family: 'Noto Serif', serif;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border: none;
+}
+
+/* Ajuste Hero */
+.hero {
+  background-color: #f8f7ff;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hero h2 {
+  font-size: 2.8rem; 
+  line-height: 1.3;
+  color: #2c2c2c;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.hero img {
+  max-width: 80%; 
+  height: auto;
+}
+
+@media (min-width: 992px) {
+  .hero img {
+    max-width: 75%; 
+  }
+}
+
+/* Imagenes de Programas*/
+.program-img {
+  width: 120px;          
+  height: 120px;
+  object-fit: cover;     
+  border-radius: 50%;    
+  border: 4px solid #3B14D5; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.noticias .card-img-top {
+  width: 100%;
+  height: 115px; 
+  object-fit: cover;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.btn-outline-primary {
+  color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--bs-primary);
+  color: #fff;
+}
+
+/* Footer */
+footer p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.footer {
+  color: #3B14D5;
+  font-family: 'Noto Serif', serif;
+}
+.footer a {
+  color: #3B14D5;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer i {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer i:hover {
+  transform: scale(1.2);
+  color: #2a0dbd; 
+}
+
+
+/* Seccion de Carreras */
+.carreras h2 {
+  font-family: 'Noto Serif', serif;
+  color: var(--bs-primary);
+}
+
+.carreras .card {
+  background-color: #f9f9ff;
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carreras .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.carreras ul li {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+}
